@@ -1,0 +1,62 @@
+[12-Nov-2023 08:06:21 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/alsahabynet/public_html/dev/vendor/composer/platform_check.php on line 28
+[12-Nov-2023 12:58:34 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/alsahabynet/public_html/vendor/composer/platform_check.php on line 28
+[12-Nov-2023 12:58:39 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/alsahabynet/public_html/vendor/composer/platform_check.php on line 28
+[12-Nov-2023 12:58:59 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/alsahabynet/public_html/vendor/composer/platform_check.php on line 28
+[22-Jan-2025 13:42:16 UTC] PHP Fatal error:  During class fetch: Uncaught ParseError: syntax error, unexpected token ";", expecting ")" in /home/webtest/public_html/alkhabier/app/Traits/Carts/CartTrait.php:62
+Stack trace:
+#0 /home/webtest/public_html/alkhabier/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/home/webtest/p...')
+#1 /home/webtest/public_html/alkhabier/app/Http/Middleware/GetActiveCart.php(11): Composer\Autoload\ClassLoader->loadClass('App\\Traits\\Cart...')
+#2 /home/webtest/public_html/alkhabier/vendor/composer/ClassLoader.php(576): include('/home/webtest/p...')
+#3 /home/webtest/public_html/alkhabier/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/home/webtest/p...')
+#4 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Http\\Middle...')
+#5 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/SortedMiddleware.php(97): class_implements('App\\Http\\Middle...')
+#6 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/SortedMiddleware.php(76): Illuminate\Routing\SortedMiddleware->middlewareNames('App\\Http\\Middle...')
+#7 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/SortedMiddleware.php(43): Illuminate\Routing\SortedMiddleware->priorityMapIndex(Array, 'App\\Http\\Middle...')
+#8 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/SortedMiddleware.php(51): Illuminate\Routing\SortedMiddleware->sortMiddleware(Array, Array)
+#9 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/SortedMiddleware.php(22): Illuminate\Routing\SortedMiddleware->sortMiddleware(Array, Array)
+#10 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(864): Illuminate\Routing\SortedMiddleware->__construct(Array, Array)
+#11 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(853): Illuminate\Routing\Router->sortMiddleware(Object(Illuminate\Support\Collection))
+#12 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(811): Illuminate\Routing\Router->resolveMiddleware(Object(Illuminate\Support\Collection), Array)
+#13 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(793): Illuminate\Routing\Router->gatherRouteMiddleware(Object(Illuminate\Routing\Route))
+#14 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#15 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#16 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#17 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#18 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#19 /home/webtest/public_html/alkhabier/app/Http/Middleware/GlobalConfigMiddleware.php(36): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\GlobalConfigMiddleware->handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 /home/webtest/public_html/alkhabier/app/Http/Middleware/FormatLinkFields.php(36): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\FormatLinkFields->handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 /home/webtest/public_html/alkhabier/app/Http/Middleware/ConvertNullStringToNull.php(19): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\ConvertNullStringToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 /home/webtest/public_html/alkhabier/app/Http/Middleware/ApiLocalization.php(20): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\ApiLocalization->handle(Object(Illuminate\Http\Request), Object(Closure))
+#27 /home/webtest/public_html/alkhabier/app/Http/Middleware/ConvertYoutubeLinkToEmbed.php(34): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#28 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\ConvertYoutubeLinkToEmbed->handle(Object(Illuminate\Http\Request), Object(Closure))
+#29 /home/webtest/public_html/alkhabier/app/Http/Middleware/CheckLang.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#30 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): App\Http\Middleware\CheckLang->handle(Object(Illuminate\Http\Request), Object(Closure))
+#31 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#32 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#35 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#36 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#38 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\Foundation\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#39 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(99): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#40 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#43 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#44 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#45 /home/webtest/public_html/alkhabier/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#46 /home/webtest/public_html/alkhabier/index.php(52): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#47 {main} in /home/webtest/public_html/alkhabier/app/Http/Middleware/GetActiveCart.php on line 11
+[27-Jan-2025 20:36:33 UTC] PHP Fatal error:  Trait "App\Traits\Products\ProductStockTrait" not found in /home/webtest/public_html/alkhabier/app/Http/Controllers/Admin/ProductController.php on line 23
+[27-Jan-2025 20:37:23 UTC] PHP Fatal error:  Trait "App\Traits\Products\ProductStockTrait" not found in /home/webtest/public_html/alkhabier/app/Http/Controllers/Admin/ProductController.php on line 23
+[12-Aug-2025 10:10:34 UTC] PHP Warning:  Module "fileinfo" is already loaded in Unknown on line 0
+[12-Aug-2025 10:10:34 UTC] PHP Warning:  Module "curl" is already loaded in Unknown on line 0
+[12-Aug-2025 10:10:50 UTC] PHP Warning:  Module "fileinfo" is already loaded in Unknown on line 0
+[12-Aug-2025 10:10:50 UTC] PHP Warning:  Module "curl" is already loaded in Unknown on line 0
+[12-Aug-2025 10:10:51 UTC] PHP Warning:  Module "fileinfo" is already loaded in Unknown on line 0
+[12-Aug-2025 10:10:51 UTC] PHP Warning:  Module "curl" is already loaded in Unknown on line 0
